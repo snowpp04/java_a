@@ -1,0 +1,11 @@
+package week6;
+
+public class Animal {
+	
+	public Animal(String s) {
+		// 자바에서는 모든 클래스의 최상위 슈퍼클래스는 Object 클래스임
+		super();
+		System.out.println("동물 : "  + s);
+	}
+
+}

@@ -1,0 +1,13 @@
+package week6;
+
+// 하나의 소스파일에 2개시앗으이 클래스가 정의될 경우
+// 반드시 1개의 클래스만 접근제한자를 puvlic 으로 지정할 수 있음
+class Good {}
+
+public class FinalOpDemo {
+
+	public static void main(String[] args) {
+		
+	}
+
+}

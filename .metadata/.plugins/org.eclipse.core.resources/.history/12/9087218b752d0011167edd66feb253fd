@@ -1,0 +1,9 @@
+package week5;
+
+public class ScoreArrayEx {
+
+	public static void main(String[] args) {
+		String course [] = { "JAVA", "C++", "HTML5", "컴퓨터비젼", "프로젝트" }
+		
+
+}

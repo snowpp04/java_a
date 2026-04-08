@@ -1,0 +1,25 @@
+package week6;
+
+public class Cylinder extends Circle {
+	private String color;
+
+	public Cylinder(String color) {
+		super();
+		this.color = color;
+	}
+	
+	public void findColor() {
+		System.out.println(color + "공이다.");	
+	}
+
+	@Override
+	public void findArea() {
+		// TODO Auto-generated method stub
+		System.out.println("넚이는 2(π*반지름*반지름) + 2*(π*반지름*높이)이다.");
+		//findRadius();
+		//secret();
+		super.findArea();
+	}
+	
+	
+}

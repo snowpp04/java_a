@@ -1,0 +1,20 @@
+package week5;
+
+public class Circle {
+    private int radius;
+
+    // 생성자
+    public Circle(int radius) {
+        this.radius = radius;
+    }
+
+    // 원의 면적 계산
+    public double getArea() {
+        return 3.14 * radius * radius;
+    }
+
+    // 반지름 값 return
+    public int getRadius() {
+        return radius;
+    }
+}

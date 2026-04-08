@@ -1,0 +1,23 @@
+package week5;
+
+import java.util.Scanner;
+
+public class ScoreArray {
+	
+	private Scanner scanner = new Scanner(System.in);
+	private String course[]; // 과목
+	private int score[];	 // 점수
+	
+	private String courseArry[][];	// {과목 , 점수}
+	
+	private int flag;		// 사용되는 배열의 종류(1차원 , 2차원)
+	private int arryLen; 	// 배열의 길이
+	
+	
+	
+	
+
+}
+
+
+

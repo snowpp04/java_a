@@ -1,0 +1,48 @@
+package week5;
+
+import java.util.Scanner;
+
+class Circle {
+    private double radius;
+    private double result;
+
+    public Circle(double radius) {
+        this.radius = radius;
+    }
+    public void show(int pos) {
+    	System.out.println("결과 (" + pos + ") :" + result);
+    }
+    public double getArea() {
+    	result = Math.PI*radius;
+        return result;
+    }
+}
+
+
+public class CircleManager {
+	Scanner scanner = new Scanner(System.in);
+	
+	// Circle 차입 배열을 생성 후 반환 
+	Circle[] createCircle(int num) {
+		Circle c[] = new Circle [num];
+		for(int i = 0; i<num; i++) {
+			System.out.print("radius(정수) >>");
+			double radius = scanner.nextDouble();
+			c[i] = new Circle(radius);
+		}
+		return c;
+	}
+	// 가장 큰 면적을 가지는 Circle 객체가 저장된 인덱스를 반환
+	int biggestIndex (Circle c []) {
+		int biggest = 0;
+		for(int i = 1; i < c.length; i++) {
+			if(c[biggest].getArea() < c[i].getArea())
+				biggest = i;
+		}
+		return biggest;
+	}
+	
+	
+	
+	
+    }

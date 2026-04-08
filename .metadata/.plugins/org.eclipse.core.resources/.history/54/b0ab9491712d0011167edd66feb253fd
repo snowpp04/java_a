@@ -1,0 +1,17 @@
+package week5;
+
+import java.util.Scanner;
+
+public class ScoreArray {
+	
+	private Scanner scanner = new Scanner(System.in);
+	private String course[];
+	private int score[];	
+	
+	
+	
+
+}
+
+
+

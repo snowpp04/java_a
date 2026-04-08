@@ -1,0 +1,33 @@
+package week5;
+
+import java.util.Scanner;
+
+class Circle {
+    private double radius;
+    private double result;
+
+    public Circle(int radius) {
+        this.radius = radius;
+    }
+    public void show(int pos) {
+    	System.out.println("결과 (" + pos + ") :" + result);
+    }
+
+    public double getArea() {
+        return 3.14 * radius * radius;
+    }
+
+    }
+
+
+public class CircleManager {
+	Scanner scanner = new Scanner(System.in);
+	
+	Cirlce[] createCircle(int num) {
+		Circle c[]
+	}
+	
+	
+	
+	
+    }
