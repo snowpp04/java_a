@@ -6,6 +6,15 @@ package week6;
 
 class Good {}
 
+class Better extends Good{
+	//final : 오버라이딩 불가 메서드
+	final protected void player() {}
+}
+
+final class Best extends Better {
+	public void player() {}
+}
+
 public class FinalOpDemo {
 
 	public static void main(String[] args) {
